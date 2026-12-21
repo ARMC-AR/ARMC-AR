@@ -19,6 +19,12 @@ I currently lead HR systems at **Ali Bin Ali Holdings, Doha**, covering **5,000+
 - Automate HR processes with **Power Apps and Power Automate**, and run AI-driven HR self-service through a Microsoft Teams chatbot
 - Open to **HRIS Manager, People Analytics Manager and HR Digital Transformation** roles
 
+## Portfolio
+
+<a href="https://abdulrahumanhris.netlify.app/"><img src="https://abdulrahumanhris.netlify.app/og-card.jpg" alt="Abdul Rahuman portfolio" width="100%" /></a>
+
+My career, HRIS projects, awards and certifications in one place: **[abdulrahumanhris.netlify.app](https://abdulrahumanhris.netlify.app/)** · [Download CV (PDF)](https://abdulrahumanhris.netlify.app/Abdul_Rahuman_CV.pdf)
+
 ## HRIS implementations
 
 | Platform | Role |
